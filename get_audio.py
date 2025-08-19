@@ -24,7 +24,7 @@ def get_audio_duration(url):
         print(f"Cannot process audio file: {e}")
         return None
 
-audio_url = "https://smsgo.uz/recording/bridge_rec_e6f2d608-93ae-4a95-8719-06bbf5fc93b4.wav"
+audio_url = "https://smsgo.uz/recording/bridge_rec_9ddd54ff-18bc-475e-8c6e-0a668ce7511b.wav"
 local = "downloaded.wav"
 
 try:
